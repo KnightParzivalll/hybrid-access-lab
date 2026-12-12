@@ -1,0 +1,133 @@
+name: hybrid-access-lab
+
+x-base: &base
+  image: hybrid-access-lab:local
+  pull_policy: never
+
+services:
+  init:
+    <<: *base
+    build: .
+    command: python3 bootstrap.py
+    network_mode: none
+    volumes:
+      - init:/init
+      - gateway:/gw
+      - control:/control
+      - prod:/prod
+      - office:/office
+      - remote:/remote
+      - unknown:/unknown
+
+  control:
+    <<: *base
+    command: python3 access_control.py
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    networks:
+      - control
+    volumes:
+      - control:/control
+    healthcheck:
+      test:
+        - CMD
+        - python3
+        - -c
+        - >-
+          from common import call;
+          assert call('http://localhost:8000/health',{},key=open('/control/token').read())[0]==200
+      interval: 2s
+      timeout: 2s
+      retries: 10
+
+  prod:
+    <<: *base
+    command: /app/start_sshd.sh
+    depends_on:
+      init:
+        condition: service_completed_successfully
+    networks:
+      - prod_a
+    volumes:
+      - prod:/prod:ro
+
+  testa:
+    <<: *base
+    command: python3 test_app.py
+    networks:
+      - test_a
+    environment:
+      PROJECT: A
+
+  testb:
+    <<: *base
+    command: python3 test_app.py
+    networks:
+      - test_b
+    environment:
+      PROJECT: B
+
+  gw:
+    <<: *base
+    command: python3 gateway.py
+    depends_on:
+      control:
+        condition: service_healthy
+      prod:
+        condition: service_started
+    networks:
+      - office
+      - remote
+      - test_a
+      - test_b
+      - prod_a
+      - control
+    sysctls:
+      net.ipv4.ip_forward: '0'
+    volumes:
+      - gateway:/gw:ro
+
+  office:
+    <<: *base
+    command: sleep infinity
+    depends_on:
+      - gw
+    networks:
+      - office
+    volumes:
+      - office:/client:ro
+      - unknown:/unknown:ro
+
+  remote:
+    <<: *base
+    command: sleep infinity
+    depends_on:
+      - gw
+    networks:
+      - remote
+    volumes:
+      - remote:/client:ro
+
+networks:
+  office:
+    internal: true
+  remote:
+    internal: true
+  test_a:
+    internal: true
+  test_b:
+    internal: true
+  prod_a:
+    internal: true
+  control:
+    internal: true
+
+volumes:
+  init: {}
+  gateway: {}
+  control: {}
+  prod: {}
+  office: {}
+  remote: {}
+  unknown: {}

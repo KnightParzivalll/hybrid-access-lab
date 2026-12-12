@@ -1,0 +1,34 @@
+{"event": "ssh_open", "sid": "e664980cd30c7ea4588b0b77", "grant": "a94eee04bee000e8aa3d", "device": "office", "t_ns": 1797038773239347578}
+{"event": "ssh_exit", "sid": "e664980cd30c7ea4588b0b77", "rc": 0, "t_ns": 1797038774263349187}
+{"event": "ssh_open", "sid": "ba283e6573a0bb476447b99a", "grant": "f6347c33dc05fec9c483", "device": "office", "t_ns": 1797038775282784258}
+{"event": "ssh_exit", "sid": "ba283e6573a0bb476447b99a", "rc": 0, "t_ns": 1797038776295124367}
+{"event": "ssh_open", "sid": "cae36bc38e6f5fd986ea4fd8", "grant": "cd2bea76101d14303092", "device": "office", "t_ns": 1797038776872087598}
+{"event": "ssh_exit", "sid": "cae36bc38e6f5fd986ea4fd8", "rc": 0, "t_ns": 1797038777884769308}
+{"event": "ssh_open", "sid": "74efed765475988f412fe98b", "grant": "b12d73c6286e24cd895a", "device": "office", "t_ns": 1797038778520805922}
+{"event": "ssh_exit", "sid": "74efed765475988f412fe98b", "rc": 0, "t_ns": 1797038779532604688}
+{"event": "ssh_open", "sid": "56e644103c6893c494b49c12", "grant": "d620a9261c946a940f90", "device": "office", "t_ns": 1797038780204318522}
+{"event": "ssh_exit", "sid": "56e644103c6893c494b49c12", "rc": 0, "t_ns": 1797038781227178818}
+{"event": "ssh_open", "sid": "6a0568430a2654a354fb3308", "grant": "c5f1dd3c621c7baa8e1a", "device": "office", "t_ns": 1797038782175034348}
+{"event": "ssh_exit", "sid": "6a0568430a2654a354fb3308", "rc": 0, "t_ns": 1797038783187753406}
+{"event": "ssh_open", "sid": "d000b3c652af5c08824cf985", "grant": "70c7f7cd50930da17a2c", "device": "office", "t_ns": 1797038784383463425}
+{"event": "ssh_exit", "sid": "d000b3c652af5c08824cf985", "rc": 0, "t_ns": 1797038785395974977}
+{"event": "ssh_open", "sid": "e73ef4bfc3804458c58e20c3", "grant": "829cb6d20b049f72801a", "device": "office", "t_ns": 1797038786267035686}
+{"event": "ssh_exit", "sid": "e73ef4bfc3804458c58e20c3", "rc": 0, "t_ns": 1797038787279012538}
+{"event": "ssh_open", "sid": "fa93fb95388086ad2b30e56c", "grant": "40b6f0bcbac7bf1fe95e", "device": "office", "t_ns": 1797038788428387901}
+{"event": "ssh_exit", "sid": "fa93fb95388086ad2b30e56c", "rc": 0, "t_ns": 1797038789442017364}
+{"event": "ssh_open", "sid": "97369ceb8b087036b4570ab9", "grant": "de2e380549544e8cbbe3", "device": "office", "t_ns": 1797038790144688938}
+{"event": "ssh_exit", "sid": "97369ceb8b087036b4570ab9", "rc": 0, "t_ns": 1797038791157292514}
+{"event": "ssh_open", "sid": "be23c3b48fd86b0ddc995977", "grant": "27e20852a5665a2f83bd", "device": "office", "t_ns": 1797038791949984366}
+{"event": "ssh_exit", "sid": "be23c3b48fd86b0ddc995977", "rc": 0, "t_ns": 1797038792962549087}
+{"event": "ssh_open", "sid": "130224ae4e4c61a3e338fd02", "grant": "a3f12bf1c7cdaebd3d56", "device": "office", "t_ns": 1797038794034012957}
+{"event": "ssh_exit", "sid": "130224ae4e4c61a3e338fd02", "rc": 0, "t_ns": 1797038795046650038}
+{"event": "ssh_open", "sid": "805278273ce8c573852a9d67", "grant": "0cea15317e388dd63d72", "device": "office", "t_ns": 1797038796214493735}
+{"event": "ssh_exit", "sid": "805278273ce8c573852a9d67", "rc": 0, "t_ns": 1797038799071092999}
+{"event": "ssh_open", "sid": "79e3c4ec8e24c7c12775a81e", "grant": "03269c1c47527f82a399", "device": "office", "t_ns": 1797038800417069636}
+{"event": "ssh_exit", "sid": "79e3c4ec8e24c7c12775a81e", "rc": 0, "t_ns": 1797038801429461324}
+{"event": "ssh_open", "sid": "aed7b0df57172da2c05de250", "grant": "daa71cc2c4ae30eb5149", "device": "office", "t_ns": 1797038802896496495}
+{"event": "ssh_open", "sid": "23513a63a8a686cb5b45c2f3", "grant": "ae665f982a7dee412ca2", "device": "office", "t_ns": 1797038803064361905}
+{"event": "ssh_open", "sid": "114d6a5f0195cf4d14734aec", "grant": "c68cdd5ff1ad07c16915", "device": "remote", "t_ns": 1797038803689091278}
+{"event": "ssh_open", "sid": "302aad97e333ab93ba89b198", "grant": "d41e6f383203207065d6", "device": "remote", "t_ns": 1797038803854514171}
+{"event": "ssh_exit", "sid": "aed7b0df57172da2c05de250", "rc": 0, "t_ns": 1797038803915016677}
+{"event": "ssh_exit", "sid": "23513a63a8a686cb5b45c2f3", "rc": 0, "t_ns": 1797038804077676446}

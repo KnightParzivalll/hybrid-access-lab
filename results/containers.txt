@@ -1,0 +1,8 @@
+NAME                          IMAGE                     COMMAND                  SERVICE   CREATED          STATUS                    PORTS
+hybrid-access-lab-control-1   hybrid-access-lab:local   "python3 access_cont…"   control   39 seconds ago   Up 38 seconds (healthy)   
+hybrid-access-lab-gw-1        hybrid-access-lab:local   "python3 gateway.py"     gw        39 seconds ago   Up 35 seconds             
+hybrid-access-lab-office-1    hybrid-access-lab:local   "sleep infinity"         office    39 seconds ago   Up 34 seconds             
+hybrid-access-lab-prod-1      hybrid-access-lab:local   "/app/start_sshd.sh"     prod      39 seconds ago   Up 37 seconds             
+hybrid-access-lab-remote-1    hybrid-access-lab:local   "sleep infinity"         remote    39 seconds ago   Up 35 seconds             
+hybrid-access-lab-testa-1     hybrid-access-lab:local   "python3 test_app.py"    testa     39 seconds ago   Up 38 seconds             
+hybrid-access-lab-testb-1     hybrid-access-lab:local   "python3 test_app.py"    testb     39 seconds ago   Up 39 seconds             

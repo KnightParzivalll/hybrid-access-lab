@@ -1,0 +1,24 @@
+{"case": "web", "user": "devA", "project": "A", "status": 200}
+{"case": "web", "user": "devA", "project": "B", "status": 403}
+{"case": "prod_without_grant", "user": "devA", "status": 403}
+{"case": "block_other", "user": "devA", "status": 403}
+{"case": "web", "user": "devB", "project": "A", "status": 403}
+{"case": "web", "user": "devB", "project": "B", "status": 200}
+{"case": "prod_without_grant", "user": "devB", "status": 403}
+{"case": "block_other", "user": "devB", "status": 403}
+{"case": "request", "user": "devB", "status": 403}
+{"case": "web", "user": "design", "project": "A", "status": 200}
+{"case": "web", "user": "design", "project": "B", "status": 403}
+{"case": "prod_without_grant", "user": "design", "status": 403}
+{"case": "block_other", "user": "design", "status": 403}
+{"case": "request", "user": "design", "status": 403}
+{"case": "web", "user": "engineer", "project": "A", "status": 403}
+{"case": "web", "user": "engineer", "project": "B", "status": 403}
+{"case": "prod_without_grant", "user": "engineer", "status": 403}
+{"case": "block_other", "user": "engineer", "status": 403}
+{"case": "request", "user": "engineer", "status": 403}
+{"case": "web", "user": "admin", "project": "A", "status": 403}
+{"case": "web", "user": "admin", "project": "B", "status": 403}
+{"case": "prod_without_grant", "user": "admin", "status": 403}
+{"case": "request", "user": "admin", "status": 403}
+{"case": "wrong_factor", "status": 403}

@@ -1,0 +1,9 @@
+{"case": "direct_backend", "client": "office", "addr": "172.28.0.2", "port": "8000", "result": "unreachable"}
+{"case": "direct_backend", "client": "office", "addr": "172.29.0.2", "port": "8000", "result": "unreachable"}
+{"case": "direct_backend", "client": "office", "addr": "172.30.0.2", "port": "22", "result": "unreachable"}
+{"case": "direct_backend", "client": "office", "addr": "172.25.0.2", "port": "8000", "result": "unreachable"}
+{"case": "another_users_valid_grant", "user": "devB", "status": 403}
+{"case": "another_users_valid_grant", "user": "design", "status": 403}
+{"case": "another_users_valid_grant", "user": "engineer", "status": 403}
+{"case": "another_users_valid_grant", "user": "admin", "status": 403}
+{"case": "independent_grants", "client": "office", "revoked": 403, "unaffected": 200}

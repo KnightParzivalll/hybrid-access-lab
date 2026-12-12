@@ -1,0 +1,13 @@
+Docker Compose version 5.7.1
+github.com/docker/buildx 0.39.0 360040a78d6113dc84e5d4dcdf0f438e1be7a41f
+Python 3.14.10
+29.9.3 linux/amd64
+OpenSSH_10.0p2, OpenSSL 3.5.10 1 Dec 2026
+Python 3.12.16
+3.22.8
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.22/main: No such file or directory
+WARNING: opening from cache https://dl-cdn.alpinelinux.org/alpine/v3.22/community: No such file or directory
+openssh-client-default-10.0_p1-r12
+openssh-server-10.0_p1-r12
+openssl-3.5.10-r0
+python3-3.12.16-r0

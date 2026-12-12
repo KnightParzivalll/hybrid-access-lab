@@ -1,0 +1,6 @@
+*
+!services/
+!services/**
+!checks/
+!checks/**
+**/__pycache__/
